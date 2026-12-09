@@ -1,28 +1,23 @@
-# Awesome-Cash-Flow-Statement-Reporting
+<div align="center">
 
-## Top Cash Flow Statement Reporting Ecosystem
+![Awesome Cash Flow Statement Reporting Banner](assets/banner.svg)
 
+</div>
 
+# 🚀 Awesome-Cash-Flow-Statement-Reporting
+
+## 💸 Top Cash Flow Statement Reporting Ecosystem
 
 <div align="center">
 
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
+[![GitHub_Stars](https://shields.io)](https://github.com/ishandutta2007/Awesome-Cash-Flow-Statement-Reporting/stargazers)
+[![GitHub forks](https://shields.io)](https://github.com/ishandutta2007/Awesome-Cash-Flow-Statement-Reporting/network/members)
 [![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
 [![License: MIT](https://shields.io)](LICENSE)
 
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -168,3 +163,20 @@ Below is a curated list of open-source accounting, ERP, plain-text ledger, and c
 | **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | 🖥️ **Desktop Double-Entry Accounting**: Mature open-source accounting application with built-in Cash Flow reports, scheduled transactions, and OFX/QIF import. |
 | **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | ⚡ **Modern Open-Source Accounting**: Core double-entry accounting engine generating real-time Cash Flow Statements, P&L, and Balance Sheets. |
 | **[Arelle](https://github.com/Arelle/Arelle)** | [![GitHub stars](https://img.shields.io/github/stars/Arelle/Arelle?style=social&color=white)](https://github.com/Arelle/Arelle/stargazers) | 📑 **XBRL / iXBRL Engine**: Open-source XBRL validator and processor for SEC/ESEF statutory Cash Flow Statement tagging and regulatory compliance. |
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cash-Flow-Statement-Reporting&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cash-Flow-Statement-Reporting&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cash Flow Statement Reporting**! 🙏 If you found this curated list helpful:
+
+- ⭐ **Star** this repository to bookmark it and help others discover it.
+- 🍴 **Fork** and contribute your favorite cash flow reporting tools or open-source ledgers.
+- 📢 **Share** it with your finance, accounting, and engineering teams.
+- ☕ **Buy me a coffee** or support ongoing curation via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007).

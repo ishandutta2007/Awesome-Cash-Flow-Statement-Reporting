@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="50%" stop-color="#0f2744"/>
+      <stop offset="100%" stop-color="#091a2e"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e3a5f" stroke-width="0.6" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated background orbs (kept subtle and behind text) -->
+  <circle cx="180" cy="80" r="90" fill="#10b981" opacity="0.08">
+    <animate attributeName="cx" values="180;230;180" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1020" cy="240" r="110" fill="#38bdf8" opacity="0.08">
+    <animate attributeName="cy" values="240;190;240" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle animated cash-flow bars in bottom-right & bottom-left background -->
+  <g opacity="0.22">
+    <rect x="60" y="245" width="14" height="45" rx="3" fill="#10b981">
+      <animate attributeName="height" values="45;65;45" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="245;225;245" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="82" y="230" width="14" height="60" rx="3" fill="#38bdf8">
+      <animate attributeName="height" values="60;40;60" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="230;250;230" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="104" y="215" width="14" height="75" rx="3" fill="#818cf8">
+      <animate attributeName="height" values="75;55;75" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="215;235;215" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="1080" y="220" width="14" height="70" rx="3" fill="#10b981">
+      <animate attributeName="height" values="70;50;70" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="220;240;220" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1102" y="235" width="14" height="55" rx="3" fill="#38bdf8">
+      <animate attributeName="height" values="55;75;55" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="235;215;235" dur="4.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1124" y="210" width="14" height="80" rx="3" fill="#818cf8">
+      <animate attributeName="height" values="80;60;80" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="210;230;210" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Top accent bar -->
+  <rect x="350" y="56" width="500" height="4" rx="2" fill="url(#accentGrad)"/>
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="600" y="135" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+    Awesome Cash Flow Statement Reporting
+  </text>
+  <text x="600" y="180" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="500" fill="#94a3b8">
+    Top Cash Flow Statement Reporting Ecosystem · SaaS, Open-Source, GAAP &amp; IFRS
+  </text>
+
+  <!-- Feature pills below subtitle -->
+  <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="275" y="215" width="150" height="32" rx="16" fill="#0f2942" stroke="#10b981" stroke-width="1.2"/>
+    <text x="350" y="236" text-anchor="middle" fill="#6ee7b7">ASC 230 / IAS 7</text>
+
+    <rect x="445" y="215" width="160" height="32" rx="16" fill="#0f2942" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="525" y="236" text-anchor="middle" fill="#7dd3fc">3-Way Modeling</text>
+
+    <rect x="625" y="215" width="150" height="32" rx="16" fill="#0f2942" stroke="#818cf8" stroke-width="1.2"/>
+    <text x="700" y="236" text-anchor="middle" fill="#c7d2fe">Open-Source GLs</text>
+
+    <rect x="795" y="215" width="130" height="32" rx="16" fill="#0f2942" stroke="#f59e0b" stroke-width="1.2"/>
+    <text x="860" y="236" text-anchor="middle" fill="#fcd34d">XBRL / iXBRL</text>
+  </g>
+</svg>
